@@ -4,6 +4,8 @@ Black Boyle Heights is a Black-centered public-interest navigator created by Fai
 
 **Live site:** [black-boyle-heights.indigo-iris-5804.chatgpt.site](https://black-boyle-heights.indigo-iris-5804.chatgpt.site)
 
+**2:44 demo:** [Black Boyle Heights | OpenAI Build Week 2026 Demo](https://youtu.be/eQC3RsbYLhg) on the XXYYZZ Society Team channel
+
 The working version is designed for people who live, work, love, organize, or pass through Boyle Heights—especially Black residents whose experiences and displacement can disappear inside neighborhood-wide statistics.
 
 ## What works
@@ -67,4 +69,8 @@ See [docs/CONTEST_SUBMISSION.md](docs/CONTEST_SUBMISSION.md) for the submission 
 
 ## License
 
-Copyright © 2026 Faith Cheltenham. All rights reserved unless a separate license is added for contest review.
+Copyright © 2026 Faith Cheltenham.
+
+The repository is licensed under the **GNU Affero General Public License v3.0 or later** (`AGPL-3.0-or-later`). Faith retains the copyright. Community members may run, study, modify, share, and charge for the software under the license terms; anyone who operates a modified version over a network must offer its corresponding source to those users.
+
+Organizations that need proprietary use, private modifications, embedding, or support without the AGPL obligations may request a separate paid commercial license. See [COMMERCIAL-LICENSING.md](COMMERCIAL-LICENSING.md). No license grants an endorsement or transfers ownership of the Black Boyle Heights identity or Faith Cheltenham's name.
