@@ -57,7 +57,7 @@ Use only this synthetic example:
 
 ## Submission receipts
 
-- Live URL: pending deployment
+- Live URL: https://black-boyle-heights.indigo-iris-5804.chatgpt.site
 - Repository: pending push
 - Public YouTube demo: pending upload
 - `/feedback` Codex session ID: `019f72db-546c-7372-9d54-767029d8564f`

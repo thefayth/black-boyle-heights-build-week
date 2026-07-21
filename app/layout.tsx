@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://black-boyle-heights.chatgpt.site"),
+  metadataBase: new URL("https://black-boyle-heights.indigo-iris-5804.chatgpt.site"),
   title: {
     default: "Black Boyle Heights | Know what happened. Build your record.",
     template: "%s | Black Boyle Heights",

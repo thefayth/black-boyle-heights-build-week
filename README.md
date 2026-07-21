@@ -2,6 +2,8 @@
 
 Black Boyle Heights is a Black-centered public-interest navigator created by Faith Cheltenham after the 2026 Lineage cold-storage fire in Boyle Heights. It translates the scale and timeline into sourced public facts, routes residents to the right agencies, helps people preserve their own evidence, and turns dated observations into a complaint they can review and send themselves.
 
+**Live site:** [black-boyle-heights.indigo-iris-5804.chatgpt.site](https://black-boyle-heights.indigo-iris-5804.chatgpt.site)
+
 The working version is designed for people who live, work, love, organize, or pass through Boyle Heights—especially Black residents whose experiences and displacement can disappear inside neighborhood-wide statistics.
 
 ## What works
