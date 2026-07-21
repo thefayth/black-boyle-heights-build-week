@@ -446,7 +446,7 @@ export function BlackBoyleHeightsApp() {
           <div className="sectionInner">
             <div className="founderStatement">
               <div className="founderMark" aria-hidden="true">FC</div>
-              <div><span className="factTag account">Faith’s organizing position</span><p className="founderPosition">Black residents should not have to disappear from a neighborhood before anyone notices what happened to us. Even if mine is the last Black family in Boyle Heights, our memories, costs, complaints, relationships and plans belong in the record—and we can organize from them.</p><cite>Faith Cheltenham · Founder, Black Boyle Heights</cite><div className="buttonRow"><a className="button" href="https://faithcheltenham.com/contact/" target="_blank" rel="noreferrer">Press and ally contact</a></div></div>
+              <div><span className="factTag account">Faith’s organizing position</span><p className="founderPosition">Black residents should not have to disappear from a neighborhood before anyone notices what happened to us. Even if mine is the last Black family in Boyle Heights, our memories, costs, complaints, relationships and plans belong in the record—and we can organize from them.</p><cite>Faith Cheltenham · Founder, Black Boyle Heights</cite><div className="buttonRow"><a className="button" href="https://thefayth.net/" target="_blank" rel="noreferrer">Press and ally contact</a></div></div>
             </div>
           </div>
         </section>
