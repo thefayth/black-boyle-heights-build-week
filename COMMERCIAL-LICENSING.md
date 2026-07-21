@@ -17,4 +17,4 @@ The software license does not grant permission to imply endorsement by Faith Che
 
 To preserve a clean chain of title for community and commercial licensing, a contributor agreement may be required before substantial outside contributions are merged.
 
-For commercial licensing or partnership inquiries, use [Faith Cheltenham's contact page](https://faithcheltenham.com/contact/) and include “Black Boyle Heights licensing” in the subject.
+For commercial licensing or partnership inquiries, use [TheFayth.net](https://thefayth.net/) and include “Black Boyle Heights licensing” in the subject.

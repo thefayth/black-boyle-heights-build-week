@@ -8,6 +8,7 @@ Recorded July 21, 2026.
 - Access policy: public; verified without a sign-in wall
 - Source repository: https://github.com/thefayth/black-boyle-heights-build-week — public, `AGPL-3.0-or-later`, with a separate commercial-license path
 - Public demo: https://youtu.be/eQC3RsbYLhg — 2:44 on the existing XXYYZZ Society Team channel; YouTube copyright checks completed with no issues
+- Public contact and press route: https://thefayth.net/
 - Primary Build Week Codex session: `019f72db-546c-7372-9d54-767029d8564f`
 
 ## Validation
