@@ -464,7 +464,7 @@ export function BlackBoyleHeightsApp() {
       <footer className="footer">
         <div className="footerInner">
           <div><h2>Black Boyle Heights</h2><p>A resident-built public-interest tool. Black-centered, publicly accessible, and designed to preserve evidence without extracting it.</p><p className="finePrint">Not legal or medical advice. Drafts and evidence entries are resident-authored and are not independently verified by Black Boyle Heights. In an emergency, call 911.</p></div>
-          <div className="footerLinks"><a href="#top">Back to top</a><a href="https://www.aqmd.gov/palos" target="_blank" rel="noreferrer">AQMD incident page</a><a href="https://civilrights.justice.gov/report/" target="_blank" rel="noreferrer">U.S. DOJ Civil Rights</a><a href="https://www.hud.gov/program_offices/fair_housing_equal_opp/complaint-process" target="_blank" rel="noreferrer">HUD Fair Housing</a></div>
+          <div className="footerLinks"><a href="#top">Back to top</a><a href="https://github.com/thefayth/black-boyle-heights-build-week" target="_blank" rel="noreferrer">Source code · AGPL-3.0</a><a href="https://www.aqmd.gov/palos" target="_blank" rel="noreferrer">AQMD incident page</a><a href="https://civilrights.justice.gov/report/" target="_blank" rel="noreferrer">U.S. DOJ Civil Rights</a><a href="https://www.hud.gov/program_offices/fair_housing_equal_opp/complaint-process" target="_blank" rel="noreferrer">HUD Fair Housing</a></div>
         </div>
       </footer>
     </div>

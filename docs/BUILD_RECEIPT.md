@@ -6,7 +6,8 @@ Recorded July 21, 2026.
 
 - Production site: https://black-boyle-heights.indigo-iris-5804.chatgpt.site
 - Access policy: public; verified without a sign-in wall
-- Source repository: https://github.com/thefayth/black-boyle-heights-build-week
+- Source repository: https://github.com/thefayth/black-boyle-heights-build-week — public, `AGPL-3.0-or-later`, with a separate commercial-license path
+- Public demo: https://youtu.be/eQC3RsbYLhg — 2:44 on the existing XXYYZZ Society Team channel; YouTube copyright checks completed with no issues
 - Primary Build Week Codex session: `019f72db-546c-7372-9d54-767029d8564f`
 
 ## Validation
@@ -31,9 +32,9 @@ Recorded July 21, 2026.
 - Public Sites v2 package SHA-256: `D0930D5299E913B322D545DB70CA0964D34BD77162DE6F04CFCD5DAB3848B219`
 - 2:44 YouTube demo MP4 SHA-256: `7466DE8103CEEC67F3CD70CFABC817E1C7309F5E420A7D87830342083B76B1DF`
 
-## Remaining external gates
+## External-gate status
 
-- Upload the prepared MP4 to Faith's existing YouTube channel and set it public
-- Add the public YouTube URL to `docs/CONTEST_SUBMISSION.md`
-- Invite `testing@devpost.com` and `build-week-event@openai.com` to the private GitHub repository, or deliberately add an open-source license and make it public
-- Complete the Devpost submission before 5:00 PM Pacific Time on July 21, 2026
+- Completed: uploaded the prepared MP4 to the existing XXYYZZ Society Team channel and published it publicly
+- Completed: recorded the public YouTube URL in the submission packet
+- Completed: added the standard GNU AGPL v3 text, documented commercial licensing, and authorized public repository visibility
+- Remaining: complete the Devpost submission before 5:00 PM Pacific Time on July 21, 2026

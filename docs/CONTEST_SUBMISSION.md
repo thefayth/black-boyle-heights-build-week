@@ -58,7 +58,7 @@ Use only this synthetic example:
 ## Submission receipts
 
 - Live URL: https://black-boyle-heights.indigo-iris-5804.chatgpt.site
-- Repository: https://github.com/thefayth/black-boyle-heights-build-week (private; judge access invitation still required)
-- Public YouTube demo: pending upload
+- Repository: https://github.com/thefayth/black-boyle-heights-build-week (public; `AGPL-3.0-or-later`)
+- Public YouTube demo: https://youtu.be/eQC3RsbYLhg (2:44; XXYYZZ Society Team)
 - `/feedback` Codex session ID: `019f72db-546c-7372-9d54-767029d8564f`
 - Build verification: `npm run lint` and `npm test`
