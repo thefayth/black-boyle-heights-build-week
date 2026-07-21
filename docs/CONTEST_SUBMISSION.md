@@ -58,7 +58,7 @@ Use only this synthetic example:
 ## Submission receipts
 
 - Live URL: https://black-boyle-heights.indigo-iris-5804.chatgpt.site
-- Repository: pending push
+- Repository: https://github.com/thefayth/black-boyle-heights-build-week (private; judge access invitation still required)
 - Public YouTube demo: pending upload
 - `/feedback` Codex session ID: `019f72db-546c-7372-9d54-767029d8564f`
 - Build verification: `npm run lint` and `npm test`
